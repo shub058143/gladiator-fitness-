@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gladiator Fitness | Trisulia</title>
+    <style>
+        :root {
+            --primary: #FF4500; /* Energetic Orange */
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+            --text-grey: #cccccc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background-color: #000;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links a {
+            color: var(--light);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: var(--text-grey);
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background-color: #ff5722;
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--primary);
+        }
+
+        /* Services Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #252525;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--light);
+        }
+
+        .card p {
+            color: var(--text-grey);
+            font-size: 0.9rem;
+        }
+
+        /* Location / Contact */
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #000;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            color: var(--text-grey);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; } /* Simple mobile hide for demo */
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Gladiator Fitness</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#programs">Programs</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Forge Your Legacy</h1>
+        <p>Welcome to Trisulia's premier training facility. Whether you are focused on hypertrophy, strength, or general fitness, we have the tools you need.</p>
+        <a href="#contact" class="btn">Join Now</a>
+    </section>
+
+    <section id="programs" class="section">
+        <h2 class="section-title">Our Focus</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Hypertrophy Training</h3>
+                <p>Science-based workout plans designed to maximize muscle growth and aesthetic development.</p>
+            </div>
+            <div class="card">
+                <h3>Strength & Conditioning</h3>
+                <p>Heavy lifting platforms and functional areas to build raw power and endurance.</p>
+            </div>
+            <div class="card">
+                <h3>Personal Coaching</h3>
+                <p>Expert guidance to refine your technique and optimize your workout split.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section" style="background-color: #252525;">
+        <h2 class="section-title">Visit Us</h2>
+        <div class="contact-container">
+            <div class="info">
+                <h3>Location</h3>
+                <p>Gladiator Fitness</p>
+                <p>Trisulia, Odisha</p>
+            </div>
+            <div class="info">
+                <h3>Hours</h3>
+                <p>Mon - Sat: 5:00 AM - 12:00 PM ,4:00PM - 10:00 PM</p>
+                <p>Sun: 6:00 AM - 12:00 PM</p>
+            </div>
+            <div class="info">
+                <h3>Contact</h3>
+                <p>+91 93378 55024</p>
+                <p>info@gladiatorfitness.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gladiator Fitness. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
